@@ -1,0 +1,4 @@
+Se consolidó todos los archivos
+se crearon un documento por cliente de todos los registros
+se reaizó tablas dinámicas. Cantidad vendida por cliente por año y mes
+se realizó un estado de cuenta por cliente
